@@ -1,8 +1,5 @@
-from typing import List
-
-
 class Solution:
-    def transpose(self, matrix: List[List[int]]) -> List[List[int]]:
+    def transpose(self, matrix: list[list[int]]) -> list[list[int]]:
         rows = len(matrix)
         cols = len(matrix[0])
 
@@ -11,8 +8,3 @@ class Solution:
             for row in range(rows):
                 transMat[col][row] = matrix[row][col]
         return transMat
-
-
-matrix = [[1, 2, 3], [4, 5, 6]]
-sol = Solution()
-print(sol.transpose(matrix))
