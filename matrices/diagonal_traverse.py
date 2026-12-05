@@ -17,8 +17,3 @@ class Solution:
             else:
                 result.extend(reversed(diagonals[i]))
         return result
-
-
-sol = Solution()
-mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-print(sol.findDiagonalOrder(mat))
