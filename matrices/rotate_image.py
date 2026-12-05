@@ -9,9 +9,7 @@ class Solution:
         n = len(matrix)
         for i in range(n):
             for j in range(i, n):
-                temp = matrix[i][j]
-                matrix[i][j] = matrix[j][i]
-                matrix[j][i] = temp
+                matrix[i][j], matrix[j][i] = matrix[j][i], matrix[i][j]
 
         for row in matrix:
             left, right = 0, len(row)-1
