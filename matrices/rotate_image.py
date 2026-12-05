@@ -16,8 +16,6 @@ class Solution:
         for row in matrix:
             left, right = 0, len(row)-1
             while left < right:
-                temp = row[left]
-                row[left] = row[right]
-                row[right] = temp
+                row[left], row[right] = row[right], row[left]
                 left += 1
                 right -= 1
