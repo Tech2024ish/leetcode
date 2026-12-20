@@ -11,4 +11,5 @@ class Solution:
             else:
                 result[indx] = nums[right] * nums[right]
                 right -= 1
+
         return result
