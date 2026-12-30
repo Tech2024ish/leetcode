@@ -17,10 +17,3 @@ class Solution:
             else:
                 low = mid + 1
         return low
-
-
-# test cases:
-nums = [1, 6, 1]
-k = 3
-s = Solution()
-print(s.smallestDistancePair(nums, k))
