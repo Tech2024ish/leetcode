@@ -7,7 +7,7 @@ class Solution:
             left = 0
 
             for right in range(len(nums)):
-                if nums[right] - nums[left] > distance:
+                while nums[right] - nums[left] > distance:
                     left += 1
                 total += right - left
             return total
@@ -21,10 +21,3 @@ class Solution:
             else:
                 low = mid + 1
         return low
-
-
-# test cases
-nums = [1, 6, 1]
-k = 3
-s = Solution()
-print(s.smallestDistancePair(nums, k))
